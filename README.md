@@ -23,3 +23,7 @@ I'm a **Backend Software Developer** focused on building reliable and scalable a
 * **LinkedIn:**(https://www.linkedin.com/in/angelo-teixeira-b00b17305/)
 * **Email:** angeloteixeira336@gmail.com
 
+
+
+https://github.com/user-attachments/assets/0a49945a-4685-41ef-9909-3b6a7ed014b9
+
