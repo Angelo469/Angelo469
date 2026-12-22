@@ -4,12 +4,12 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 
 ---
 
+<img align="right" src="https://github.com" alt="Silver Surfer" width="460" />
+
 ### 📬 Connect with me!
 
 * 📧 **Email:** `angeloteixeira336@gmail.com`
-* 💼 **LinkedIn:** [linkedin.com/in/angelo-teixeira-b00b17305](https://www.linkedin.com/in/angelo-teixeira-b00b17305/)
-
-<img align="right" src="https://github.com/user-attachments/assets/04b37c12-0926-420d-81da-cdbc71f17432" alt="Silver Surfer" width="260" />
+* 💼 **LinkedIn:** [linkedin.com](https://linkedin.com)
 
 ### 🛠️ My Stack
 
