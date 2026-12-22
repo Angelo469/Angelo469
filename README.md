@@ -4,26 +4,21 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 
 ---
 
-<img align="right" src="./silver-surfer.gif" alt="Silver Surfer" width="350" />
+<img align="right" src="./silver-surfer.gif" alt="Silver Surfer" width="320" />
 
-### Connect with me!
+### 📬 Connect with me!
 
-<p align="left">
-  <a href="mailto:angeloteixeira336@gmail.com" target="_blank">
-    <img src="https://shields.io" alt="Email" />
-  </a>
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-</p>
+* 📧 **Email:** `angeloteixeira336@gmail.com`
+* 💼 **LinkedIn:** [linkedin.com](https://linkedin.com)
 
-### My Stack ~
+### 🛠️ My Stack
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" alt="My Stack" />
-  </a>
-</p>
+| Category | Technologies |
+| :--- | :--- |
+| **Backend & Desktop** | `Java` · `JavaFX` · `JDBC` · `Maven` |
+| **Database** | `SQL` · `MySQL` |
+| **Frontend** | `HTML` · `CSS` · `JavaScript` |
+| **Tools & Versioning** | `Git` · `GitHub` · `IntelliJ IDEA` |
 
 <br clear="right"/>
 
