@@ -9,11 +9,11 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 ### Connect with me!
 
 <p align="left">
-  <a href="mailto:seuemail@exemplo.com" target="_blank">
-    <img src="COLE_AQUI_LINK_BADGE_EMAIL" alt="Email" />
+  <a href="mailto:angeloteixeira336@gmail.com" target="_blank">
+    <img src="https://shields.io" alt="Email" />
   </a>
-  <a href="https://linkedin.com" target="_blank">
-    <img src="COLE_AQUI_LINK_BADGE_LINKEDIN" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/angelo-teixeira-b00b17305/" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
   </a>
 </p>
 
@@ -21,7 +21,7 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="COLE_AQUI_LINK_SKILL_ICONS" alt="My Stack" />
+    <img src="https://skillicons.dev" alt="My Stack" />
   </a>
 </p>
 
