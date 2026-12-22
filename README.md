@@ -27,7 +27,13 @@ I'm a **Backend Software Developer** focused on building reliable and scalable a
 
 
 
-https://github.com/user-attachments/assets/b07e0e73-e759-4839-ba18-c870fc4a38b6
+
+![Uploading silver-surfer-space-stars-moewalls-com-ezgif.com-optimize-_online-video-cutter.com_.gif…]()
+
+
+
+
+
 
 
 
