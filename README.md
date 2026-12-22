@@ -3,7 +3,8 @@
 I'm a **Backend & Desktop Software Developer** focused on building reliable applications with **Java** and **SQL**, with experience in **JavaFX**, **HTML**, **CSS**, and **JavaScript**. Currently looking for junior/entry-level opportunities and open to international remote roles.
 
 ---
-<img width="460" height="460" alt="silver-surfer gif" src="https://github.com/user-
+<img align="right" src="<img width="3840" height="2160" alt="silver-surfer gif" src="https://github.com/user-attachments/assets/22dfdc0b-863b-4364-ab45-f03815ceb367" />" width="460" />
+
 
 ### 📬 Connect with me!
 
