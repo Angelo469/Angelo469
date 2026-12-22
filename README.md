@@ -22,13 +22,13 @@ I'm a **Backend Software Developer** focused on building reliable and scalable a
 ### 📫 How to reach me
 * **LinkedIn:**(https://www.linkedin.com/in/angelo-teixeira-b00b17305/)
 * **Email:** angeloteixeira336@gmail.com
+<img width="3840" height="2160" alt="GIF" src="https://github.com/user-attachments/assets/94e889f3-e283-4db9-9570-62088f5c04e1" />
 
 
 
 
 
 
-![Uploading silver-surfer-space-stars-moewalls-com-ezgif.com-optimize-_online-video-cutter.com_.gif…]()
 
 
 
