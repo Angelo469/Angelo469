@@ -4,19 +4,7 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 
 ---
 
-<img align="right" src="<img align="right" src="https://github.com" alt="Silver Surfer" width="260" />
-
-### 🛠️ My Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Backend & Desktop** | `Java` · `JavaFX` · `JDBC` · `Maven` |
-| **Database** | `SQL` · `MySQL` |
-| **Frontend** | `HTML` · `CSS` · `JavaScript` |
-| **Tools & Versioning** | `Git` · `GitHub` · `IntelliJ IDEA` |
-
-<br clear="right"/>
-" alt="Silver Surfer" width="460" />
+<img align="right" src="https://github.com" alt="Silver Surfer" width="460" />
 
 ### 📬 Connect with me!
 
