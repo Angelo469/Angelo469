@@ -4,26 +4,16 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 
 ---
 
-<img align="right" src="https://github.com/user-attachments/assets/94e889f3-e283-4db9-9570-62088f5c04e1" alt="Silver Surfer" width="280" />
-
-### 📌 Featured Projects
-* **[FreelanceHub](https://github.com)** — Desktop application for freelancer and international project management built with Java 21, JavaFX, and MySQL.
-* **[TechShop](https://github.com)** — Java-based e-commerce management system for product catalog, inventory control, and order processing.
-* **[CarTracker](https://github.com)** — Vehicle tracking and fleet management application built with Java and relational database integration.
-* **[AuctionSystem](https://github.com)** — Java-based auction management system for automating bidding workflows and item tracking.
-
-<br clear="right"/>
-
----
+<img align="right" src="https://github.com" alt="Silver Surfer" width="350" />
 
 ### Connect with me!
 
 <p align="left">
   <a href="mailto:seuemail@exemplo.com" target="_blank">
-    <img src="https://shields.io" alt="Email" />
+    <img src="COLE_AQUI_LINK_BADGE_EMAIL" alt="Email" />
   </a>
   <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
+    <img src="COLE_AQUI_LINK_BADGE_LINKEDIN" alt="LinkedIn" />
   </a>
 </p>
 
@@ -31,6 +21,16 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" alt="My Stack" />
+    <img src="COLE_AQUI_LINK_SKILL_ICONS" alt="My Stack" />
   </a>
 </p>
+
+<br clear="right"/>
+
+---
+
+### 📌 Featured Projects
+* **[FreelanceHub](https://github.com)** — Desktop application for freelancer and international project management built with Java 21, JavaFX, and MySQL.
+* **[TechShop](https://github.com)** — Java-based e-commerce management system for product catalog, inventory control, and order processing.
+* **[CarTracker](https://github.com)** — Vehicle tracking and fleet management application built with Java and relational database integration.
+* **[AuctionSystem](https://github.com)** — Java-based auction management system for automating bidding workflows and item tracking.
