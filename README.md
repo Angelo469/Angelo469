@@ -4,7 +4,6 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 
 ---
 
-<img width="460" height="460" alt="silver-surfer gif" src="https://github.com/user-attachments/assets/04978804-2544-4d0e-9d2d-3f19ae6e35f2" />
 
 ### 📬 Connect with me!
 
@@ -17,7 +16,7 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 | Category | Technologies |
 | :--- | :--- |
 | **Backend & Desktop** | `Java` · `JavaFX` · `JDBC` · `Maven` |
-| **Database** | `SQL` · `MySQL` |
+| **Database** | `SQL` · `MySQL` |                                                                            <img width="460" height="460" alt="silver-surfer gif" src="https://github.com/user-attachments/assets/04978804-2544-4d0e-9d2d-3f19ae6e35f2" />
 | **Frontend** | `HTML` · `CSS` · `JavaScript` |
 | **Tools & Versioning** | `Git` · `GitHub` · `IntelliJ IDEA` |
 
