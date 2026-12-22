@@ -4,7 +4,7 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 
 ---
 
-<img align="right" src="https://github.com" alt="Silver Surfer" width="350" />
+<img align="right" src="./silver-surfer.gif" alt="Silver Surfer" width="350" />
 
 ### Connect with me!
 
@@ -12,7 +12,7 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
   <a href="mailto:angeloteixeira336@gmail.com" target="_blank">
     <img src="https://shields.io" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/angelo-teixeira-b00b17305/" target="_blank">
+  <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
 </p>
