@@ -1,21 +1,18 @@
 ### Hi there, I'm Angelo Teixeira 👋
 
-I'm a **Backend Software Developer** focused on building reliable and scalable applications with **Java** and **SQL**, with foundational knowledge in **CSS** for frontend integration. Currently looking for junior/entry-level opportunities and open to international remote roles.
+I'm a **Backend & Desktop Software Developer** focused on building reliable applications with **Java** and **SQL**, with experience in **JavaFX**, **HTML**, **CSS**, and **JavaScript**. Currently looking for junior/entry-level opportunities and open to international remote roles.
 
 ---
 
-### 🛠️ Tech Stack
-* **Backend:** Java, Object-Oriented Programming (OOP), REST APIs
-* **Database:** SQL, Relational Database Modeling
-* **Frontend:** CSS, HTML, javascript
-* **Tools:** Git, GitHub
-
----
+<img align="right" src="https://github.com/user-attachments/assets/94e889f3-e283-4db9-9570-62088f5c04e1" alt="Silver Surfer" width="280" />
 
 ### 📌 Featured Projects
-* **[FreelanceHub](https://github.com)** — Platform designed to connect freelancers and clients.
-* **[TechShop](https://github.com)** — E-commerce backend system for product and order management.
-* **[Cartracker](https://github.com)** — Vehicle tracking and management application.
+* **[FreelanceHub](https://github.com)** — Desktop application for freelancer and international project management built with Java 21, JavaFX, and MySQL.
+* **[TechShop](https://github.com)** — Java-based e-commerce management system for product catalog, inventory control, and order processing.
+* **[CarTracker](https://github.com)** — Vehicle tracking and fleet management application built with Java and relational database integration.
+* **[AuctionSystem](https://github.com)** — Java-based auction management system for automating bidding workflows and item tracking.
+
+<br clear="right"/>
 
 ---
 
@@ -37,22 +34,3 @@ I'm a **Backend Software Developer** focused on building reliable and scalable a
     <img src="https://skillicons.dev" alt="My Stack" />
   </a>
 </p>
-
-<img width="3840" height="2160" alt="GIF" src="https://github.com/user-attachments/assets/94e889f3-e283-4db9-9570-62088f5c04e1" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
