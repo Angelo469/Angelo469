@@ -4,7 +4,7 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 
 ---
 
-"<img width="3840" height="2160" alt="silver-surfer gif" src="https://github.com/user-attachments/assets/04978804-2544-4d0e-9d2d-3f19ae6e35f2" />"
+<img width="384" height="2160" alt="silver-surfer gif" src="https://github.com/user-attachments/assets/04978804-2544-4d0e-9d2d-3f19ae6e35f2" />
 
 ### 📬 Connect with me!
 
