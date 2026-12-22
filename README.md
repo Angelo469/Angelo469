@@ -4,12 +4,13 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 
 ---
 
-<img align="right" src="https://github.com" alt="Silver Surfer" width="460" />
+<img align="right" src="<img width="3840" height="2160" alt="silver-surfer gif" src="https://github.com/user-attachments/assets/04978804-2544-4d0e-9d2d-3f19ae6e35f2" />" alt="Silver Surfer" width="460" />
 
 ### 📬 Connect with me!
 
+
 * 📧 **Email:** `angeloteixeira336@gmail.com`
-* 💼 **LinkedIn:** [linkedin.com](https://linkedin.com)
+* 💼 **LinkedIn:** [[linkedin.com](COLE_AQUI_O_LINK_DO_LINKEDIN)](https://www.linkedin.com/in/angelo-teixeira-b00b17305/)
 
 ### 🛠️ My Stack
 
@@ -25,7 +26,7 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 ---
 
 ### 📌 Featured Projects
-* **[FreelanceHub](https://github.com)** — Desktop application for freelancer and international project management built with Java 21, JavaFX, and MySQL.
-* **[TechShop](https://github.com)** — Java-based e-commerce management system for product catalog, inventory control, and order processing.
-* **[CarTracker](https://github.com)** — Vehicle tracking and fleet management application built with Java and relational database integration.
-* **[AuctionSystem](https://github.com)** — Java-based auction management system for automating bidding workflows and item tracking.
+* **[FreelanceHub](COLE_AQUI_LINK_FREELANCEHUB)** — Desktop application for freelancer and international project management built with Java 21, JavaFX, and MySQL.
+* **[TechShop](COLE_AQUI_LINK_TECHSHOP)** — Java-based e-commerce management system for product catalog, inventory control, and order processing.
+* **[CarTracker](COLE_AQUI_LINK_CARTRACKER)** — Vehicle tracking and fleet management application built with Java and relational database integration.
+* **[AuctionSystem](COLE_AQUI_LINK_AUCTIONSYSTEM)** — Java-based auction management system for automating bidding workflows and item tracking.
