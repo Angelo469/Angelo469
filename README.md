@@ -3,7 +3,7 @@
 I'm a **Backend & Desktop Software Developer** focused on building reliable applications with **Java** and **SQL**, with experience in **JavaFX**, **HTML**, **CSS**, and **JavaScript**. Currently looking for junior/entry-level opportunities and open to international remote roles.
 
 ---
-
+<img width="460" height="460" alt="silver-surfer gif" src="https://github.com/user-
 
 ### 📬 Connect with me!
 
@@ -16,7 +16,7 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 | Category | Technologies |
 | :--- | :--- |
 | **Backend & Desktop** | `Java` · `JavaFX` · `JDBC` · `Maven` |
-| **Database** | `SQL` · `MySQL` |                                                                            <img width="460" height="460" alt="silver-surfer gif" src="https://github.com/user-attachments/assets/04978804-2544-4d0e-9d2d-3f19ae6e35f2" />
+| **Database** | `SQL` · `MySQL` |                                                                         
 | **Frontend** | `HTML` · `CSS` · `JavaScript` |
 | **Tools & Versioning** | `Git` · `GitHub` · `IntelliJ IDEA` |
 
