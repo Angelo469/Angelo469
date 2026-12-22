@@ -10,7 +10,7 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 
 
 * 📧 **Email:** `angeloteixeira336@gmail.com`
-* 💼 **LinkedIn:** [[linkedin.com](COLE_AQUI_O_LINK_DO_LINKEDIN)](https://www.linkedin.com/in/angelo-teixeira-b00b17305/)
+* 💼 **LinkedIn:** [[linkedin.com]((https://www.linkedin.com/in/angelo-teixeira-b00b17305/))
 
 ### 🛠️ My Stack
 
