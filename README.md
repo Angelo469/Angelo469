@@ -9,9 +9,7 @@ I'm a **Backend & Desktop Software Developer** focused on building reliable appl
 * 📧 **Email:** `angeloteixeira336@gmail.com`
 * 💼 **LinkedIn:** [linkedin.com/in/angelo-teixeira-b00b17305](https://www.linkedin.com/in/angelo-teixeira-b00b17305/)
 
-<img align="right" src="<img width="3840" height="2160" alt="silver-surfer gif" src="https://github.com/user-attachments/assets/04b37c12-0926-420d-81da-cdbc71f17432" />" alt="Silver Surfer" width="260" />
-
-
+<img align="right" src="https://github.com/user-attachments/assets/04b37c12-0926-420d-81da-cdbc71f17432" alt="Silver Surfer" width="260" />
 
 ### 🛠️ My Stack
 
