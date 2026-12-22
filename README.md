@@ -25,5 +25,11 @@ I'm a **Backend Software Developer** focused on building reliable and scalable a
 
 
 
-<img width="1280" height="800" alt="poster-1280" src="https://github.com/user-attachments/assets/65cbd875-0e20-44c8-ae3f-b47d6652365f" />
+
+
+https://github.com/user-attachments/assets/b07e0e73-e759-4839-ba18-c870fc4a38b6
+
+
+
+
 
