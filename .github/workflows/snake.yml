@@ -14,8 +14,8 @@ jobs:
           github_user_name: Angelo469
           github_token: ${{ secrets.SNAKE_TOKEN || github.token }}
           outputs: |
-            dist/snake.gif
-            dist/snake.svg
+            "dist/snake.gif?palette=github-dark&color_snake=%23c084fc&color_background=%230d1117"
+            "dist/snake.svg?palette=github-dark&color_snake=%23c084fc"
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
