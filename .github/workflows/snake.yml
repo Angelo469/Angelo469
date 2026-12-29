@@ -17,6 +17,7 @@ jobs:
       - name: Apply dark profile background
         shell: bash
         run: |
+          sudo chmod u+w dist/snake.svg
           python3 - <<'PY'
           from pathlib import Path
 
