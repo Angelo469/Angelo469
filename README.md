@@ -42,6 +42,6 @@ public class Angelo {
 
 ---
 
-<p align="center"><img width="100%" alt="snake" src="https://raw.githubusercontent.com/Angelo469/Angelo469/output/snake.svg" /></p>
+<p align="center"><img width="100%" alt="snake" src="https://raw.githubusercontent.com/Angelo469/Angelo469/output/snake.gif" /></p>
 
 <img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:434343,100:c0c0c0&height=120&section=footer" />
