@@ -13,9 +13,21 @@ jobs:
         with:
           github_user_name: Angelo469
           github_token: ${{ secrets.SNAKE_TOKEN || github.token }}
-          outputs: |
-            "dist/snake.gif?palette=github-dark&color_snake=%23c084fc&color_background=%230d1117"
-            "dist/snake.svg?palette=github-dark&color_snake=%23c084fc"
+          outputs: "dist/snake.svg?palette=github-dark&color_snake=%23c084fc"
+      - name: Apply dark profile background
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          path = Path("dist/snake.svg")
+          svg = path.read_text(encoding="utf-8")
+          opening_tag_end = svg.find(">")
+          background = '<rect width="100%" height="100%" fill="#0d1117"/>'
+          if opening_tag_end != -1 and background not in svg:
+              svg = svg[:opening_tag_end + 1] + background + svg[opening_tag_end + 1:]
+              path.write_text(svg, encoding="utf-8")
+          PY
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
